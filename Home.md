@@ -1,4 +1,4 @@
-# ADS (Autonomous Driving System) 
+# Inha ADS (Autonomous Driving System) 
 
 - 개발자 인수인계 문서
 
