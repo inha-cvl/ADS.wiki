@@ -1,4 +1,6 @@
-# ADS (Autonomous Driving System) - 개발자 인수인계 문서
+# ADS (Autonomous Driving System) 
+
+- 개발자 인수인계 문서
 
 ## 📋 목차
 
